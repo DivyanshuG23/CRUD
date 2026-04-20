@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔥 NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo"> My Todo</h2>
+
+  <!-- RIGHT SIDE LOGO IMAGE -->
+  <div class="logo-box">
+    <img src="C:\Users\divya\OneDrive\Desktop\To-Do\frontend\logo.jpeg" alt="logo">
+  </div>
+</nav>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- AUTH -->
+  <div id="authBox">
+    <h3>Welcome</h3>
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="signup()">Signup</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- TODO -->
+  <div id="todoBox" style="display:none;">
+    <h3>Your Tasks </h3>
+
+    <div class="input-area">
+      <input id="task" placeholder="Enter task...">
+      <button onclick="addTodo()">Add</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
